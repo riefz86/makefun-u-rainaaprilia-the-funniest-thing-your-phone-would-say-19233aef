@@ -1,0 +1,17 @@
+Build an entry for the make.fun bounty "The Funniest Thing Your Phone Would Say"
+(slug u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef, $2, program/v1).
+
+The entry is a program (main.py) that writes ONE line of text to /output/entry.txt.
+The line must be 1-200 UTF-8 characters, one line, in the phone's own voice: the
+funniest thing a phone would say if it could talk.
+
+Write a line that is distinctive, not a stock phrase: one clear joke, the phone
+noticing its battery and its owner's habits, with a surprising turn that stays
+funny on a second read. Keep it short enough to remember and repeat.
+
+Chosen line: the phone calls out its owner for telling three people "going to
+bed now" while it is 3 a.m. and the phone is at 4% battery — and the phone is
+the only one who actually believed the owner.
+
+Then verify locally: run main.py twice, check /output/entry.txt is the same
+single line both times and within 1-200 characters.
